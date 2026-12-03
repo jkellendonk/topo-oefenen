@@ -6,67 +6,67 @@
     },
     "questions": [
         {
-            "place": "IJsland",
+            "place": "Reykjavik",
             "answer": "1"
         },
         {
-            "place": "Noorwegen",
+            "place": "Oslo",
             "answer": "2"
         },
         {
-            "place": "Zweden",
+            "place": "Stockholm",
             "answer": "3"
         },
         {
-            "place": "Finland",
+            "place": "Helsinki",
             "answer": "4"
         },
         {
-            "place": "Ierland",
+            "place": "Dublin",
             "answer": "5"
         },
         {
-            "place": "Noord-Ierland",
+            "place": "Belfast",
             "answer": "6"
         },
         {
-            "place": "Schotland",
+            "place": "Edinburgh",
             "answer": "7"
         },
         {
-            "place": "Engeland",
+            "place": "Londen",
             "answer": "8"
         },
         {
-            "place": "Wales",
+            "place": "Cardiff",
             "answer": "9"
         },
         {
-            "place": "Denemarken",
+            "place": "Kopenhagen",
             "answer": "10"
         },
         {
-            "place": "Estland",
+            "place": "Tallinn",
             "answer": "11"
         },
         {
-            "place": "Letland",
+            "place": "Riga",
             "answer": "12"
         },
         {
-            "place": "Litouwen",
+            "place": "Vilnius",
             "answer": "13"
         },
         {
-            "place": "Rusland",
+            "place": "Moskou",
             "answer": "14"
         },
         {
-            "place": "Nederland",
+            "place": "Amsterdam",
             "answer": "15"
         },
         {
-            "place": "België",
+            "place": "Brussel",
             "answer": "16"
         },
         {
@@ -74,115 +74,115 @@
             "answer": "17"
         },
         {
-            "place": "Duitsland",
+            "place": "Berlijn",
             "answer": "18"
         },
         {
-            "place": "Polen",
+            "place": "Warschau",
             "answer": "19"
         },
         {
-            "place": "Wit-Rusland",
+            "place": "Minsk",
             "answer": "20"
         },
         {
-            "place": "Tsjechië",
+            "place": "Praag",
             "answer": "21"
         },
         {
-            "place": "Frankrijk",
+            "place": "Parijs",
             "answer": "22"
         },
         {
-            "place": "Zwitserland",
+            "place": "Bern",
             "answer": "23"
         },
         {
-            "place": "Oostenrijk",
+            "place": "Wenen",
             "answer": "24"
         },
         {
-            "place": "Slowakije",
+            "place": "Bratislava",
             "answer": "25"
         },
         {
-            "place": "Oekraïne",
+            "place": "Kyiv",
             "answer": "26"
         },
         {
-            "place": "Italië",
+            "place": "Rome",
             "answer": "27"
         },
         {
-            "place": "Slovenië",
+            "place": "Ljubljana",
             "answer": "28"
         },
         {
-            "place": "Kroatië",
+            "place": "Zagreb",
             "answer": "29"
         },
         {
-            "place": "Hongarije",
+            "place": "Boedapest",
             "answer": "30"
         },
         {
-            "place": "Moldavië",
+            "place": "Chisinau",
             "answer": "31"
         },
         {
-            "place": "Roemenië",
+            "place": "Boekarest",
             "answer": "32"
         },
         {
-            "place": "Bosnië en Herzegovina",
+            "place": "Sarajevo",
             "answer": "33"
         },
         {
-            "place": "Servië",
+            "place": "Belgrado",
             "answer": "34"
         },
         {
-            "place": "Montenegro",
+            "place": "Podgorica",
             "answer": "35"
         },
         {
-            "place": "Kosovo",
+            "place": "Pristina",
             "answer": "36"
         },
         {
-            "place": "Bulgarije",
+            "place": "Sofia",
             "answer": "37"
         },
         {
-            "place": "Albanië",
+            "place": "Tirana",
             "answer": "38"
         },
         {
-            "place": "Macedonië",
+            "place": "Skopje",
             "answer": "39"
         },
         {
-            "place": "Griekenland",
+            "place": "Athene",
             "answer": "40"
         },
         {
-            "place": "Turkije",
+            "place": "Ankara",
             "answer": "41"
         },
         {
-            "place": "Portugal",
+            "place": "Lissabon",
             "answer": "42"
         },
         {
-            "place": "Spanje",
+            "place": "Madrid",
             "answer": "43"
         },
         {
-            "place": "Malta",
+            "place": "Valletta",
             "answer": "44"
         },
         {
-            "place": "Cyprus",
+            "place": "Nicosia",
             "answer": "45"
         }
     ]

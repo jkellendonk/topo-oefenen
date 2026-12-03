@@ -94,6 +94,19 @@ describe('TOPO_PACKS', () => {
   })
 })
 
+describe('Hoofdsteden van Europa', () => {
+  it('asks for capitals, not countries (same numbering as the landen map)', () => {
+    const q = byId('hoofdsteden_europa').data.questions
+    expect(q).toHaveLength(45)
+    expect(q.find((x) => x.answer === '1').place).toBe('Reykjavik')
+    expect(q.find((x) => x.answer === '15').place).toBe('Amsterdam')
+    expect(q.find((x) => x.answer === '45').place).toBe('Nicosia')
+    const landen = new Set(placesOf('landen_europa'))
+    // Luxemburg is the only capital that shares its country's name
+    expect(placesOf('hoofdsteden_europa').filter((p) => landen.has(p))).toEqual(['Luxemburg'])
+  })
+})
+
 describe('Groep 8 werelddeel-kaarten — data matches the printed lists', () => {
   it('Noord-Amerika: 7 items, Alaska and Hawaï use Roman numerals', () => {
     expect(answersOf('landen_noord_amerika')).toEqual(['1', '2', '3', '4', '5', 'I', 'II'])
